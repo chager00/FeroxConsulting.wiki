@@ -3,9 +3,9 @@
 ***
 
 >[HG](#)<br>
->[Praxis](#)
->[Parkway](#)
->[Datum](#)
->[Monroe](#)
->[Competition](#)
->[Mid-State](#)
+>[Praxis](#)<br>
+>[Parkway](#)<br>
+>[Datum](#)<br>
+>[Monroe](#)<br>
+>[Competition](#)<br>
+>[Mid-State](#)<br>
