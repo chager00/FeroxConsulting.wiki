@@ -2,10 +2,10 @@
 
 ***
 
->[HG](https://github.com/chager00/FeroxConsulting/wiki/Client:-Huizenga-Group)<br>
->[Praxis](#)<br>
->[Parkway](#)<br>
->[Datum](#)<br>
->[Monroe](#)<br>
->[Competition](#)<br>
->[Mid-State](#)<br>
+>[HG](https://github.com/chager00/FeroxConsulting/wiki/Client:-HG)<br>
+>[Prxs](#)<br>
+>[Prkw](#)<br>
+>[Dtm](#)<br>
+>[Mnro](#)<br>
+>[Comp](#)<br>
+>[Mid](#)<br>
